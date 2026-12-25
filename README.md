@@ -44,7 +44,7 @@ class Engineer:
 ## Contact
 
 <p align="center">
-    <a href="https://www.linkedin.com/in/samir-ouaammou-53a1b5333/">
+    <a href="https://www.linkedin.com/in/samir-ouaammou/">
         <img alt="LinkedIn Profile" src="https://img.shields.io/badge/-LinkedIn-0072b1?style=flat&logo=Linkedin&logoColor=white" />
     </a>
     <a href="https://discord.com/users/samir_ouaammou">
